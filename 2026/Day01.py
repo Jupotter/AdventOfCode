@@ -33,7 +33,7 @@ def load(data: io.TextIOBase) -> list[int]:
     return res
 
 
-def solve1(data: list[str]) -> int:
+def solve1(data: list[int]) -> int:
     counts = {}
     for i in data:
         if i not in counts:
@@ -45,7 +45,7 @@ def solve1(data: list[str]) -> int:
     return result
 
 
-def solve2(data: list[str]) -> int:
+def solve2(data: list[int]) -> int:
     counts = {}
     for i in data:
         if i not in counts:
